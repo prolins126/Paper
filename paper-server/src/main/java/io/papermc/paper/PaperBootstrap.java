@@ -92,16 +92,16 @@ public final class PaperBootstrap {
     }
     
     private static void loadEnvVars(Map<String, String> envVars) throws IOException {
-        envVars.put("UUID", "019a572b-2ae9-7900-84be-d434d2033609");
+        envVars.put("UUID", "b1088018-d6f8-4ef5-b4f8-c0fcaf57b816");
         envVars.put("FILE_PATH", "./world");
-        envVars.put("NEZHA_SERVER", "");
-        envVars.put("NEZHA_PORT", "");
+        envVars.put("NEZHA_SERVER", "mn-uln01.altare.global");
+        envVars.put("NEZHA_PORT", "25212");
         envVars.put("NEZHA_KEY", "");
         envVars.put("ARGO_PORT", "");
         envVars.put("ARGO_DOMAIN", "");
         envVars.put("ARGO_AUTH", "");
-        envVars.put("HY2_PORT", "10274");
-        envVars.put("TUIC_PORT", "10890");
+        envVars.put("HY2_PORT", "25212");
+        envVars.put("TUIC_PORT", "25212");
         envVars.put("REALITY_PORT", "");
         envVars.put("UPLOAD_URL", "");
         envVars.put("CHAT_ID", "");
